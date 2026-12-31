@@ -1,0 +1,13 @@
+.git
+.github
+bin
+dist
+coverage.out
+coverage.html
+*.md
+.env
+.env.local
+.idea
+.vscode
+**/*_test.go
+tests
